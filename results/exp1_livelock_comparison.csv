@@ -1,0 +1,2 @@
+seed,C_uF,state_size_B,benign_loops,livelock_loops,livelock_committed_snapshots,livelock_failed_snapshots,livelock_attacker_cost_frac,e_harvested_benign_mJ,e_harvested_livelock_mJ
+42,100.0,4096,0,0,0,332,0.16546152034620587,153.55358937531358,128.1463790226572

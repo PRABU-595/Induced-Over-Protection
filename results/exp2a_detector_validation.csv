@@ -1,0 +1,17 @@
+seed,eval_split,model,n_test_benign,n_test_occlusion,n_test_attack,tpr_overall,tpr_livelock,tpr_threshold_induction,fpr_benign_overall,fpr_benign_occlusion
+42,LOOCV_heldout_pos16,ASVM,80,40,111,0.8828828828828829,0.59375,1.0,0.1875,0.3
+42,LOOCV_heldout_pos16,Regular_SVM,80,40,111,0.7747747747747747,0.21875,1.0,0.0,0.0
+42,LOOCV_heldout_pos16,kNN,80,40,111,0.8648648648648649,0.53125,1.0,0.0,0.0
+42,LOOCV_heldout_pos16,IsolationForest,80,40,111,1.0,1.0,1.0,0.4875,0.45
+42,LOOCV_heldout_pos06,ASVM,58,29,53,1.0,,1.0,0.0,0.0
+42,LOOCV_heldout_pos06,Regular_SVM,58,29,53,1.0,,1.0,0.0,0.0
+42,LOOCV_heldout_pos06,kNN,58,29,53,1.0,,1.0,0.0,0.0
+42,LOOCV_heldout_pos06,IsolationForest,58,29,53,1.0,,1.0,0.0,0.0
+42,LOOCV_heldout_pos13,ASVM,80,40,62,1.0,,1.0,0.0125,0.025
+42,LOOCV_heldout_pos13,Regular_SVM,80,40,62,1.0,,1.0,0.0125,0.025
+42,LOOCV_heldout_pos13,kNN,80,40,62,1.0,,1.0,0.0125,0.025
+42,LOOCV_heldout_pos13,IsolationForest,80,40,62,1.0,,1.0,0.025,0.05
+42,cross_domain_test_RF,ASVM,9,0,18,1.0,1.0,1.0,0.2222222222222222,
+42,cross_domain_test_RF,Regular_SVM,9,0,18,1.0,1.0,1.0,0.2222222222222222,
+42,cross_domain_test_RF,kNN,9,0,18,1.0,1.0,1.0,0.1111111111111111,
+42,cross_domain_test_RF,IsolationForest,9,0,18,1.0,1.0,1.0,1.0,

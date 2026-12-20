@@ -1,0 +1,13 @@
+seed,held_out_pos,model,n_test_total,n_test_occlusion,macro_f1,fpr_benign_all,fpr_benign_occlusion
+42,pos06,Ours_Linear,168,29,1.0,0.0,0.0
+42,pos06,Ours_DecisionTree,168,29,0.9885023292695014,0.034482758620689655,0.06896551724137931
+42,pos13,Ours_Linear,224,40,0.9958331705665585,0.0125,0.025
+42,pos13,Ours_DecisionTree,224,40,0.9905937683715461,0.0,0.0
+42,pos14,Ours_Linear,300,40,0.9873184552707694,0.0,0.0
+42,pos14,Ours_DecisionTree,300,40,0.9811129880748523,0.0379746835443038,0.075
+42,pos16,Ours_Linear,269,40,1.0,0.0,0.0
+42,pos16,Ours_DecisionTree,269,40,0.9909552882906076,0.0125,0.025
+42,pos17,Ours_Linear,277,40,0.9937490232848882,0.025,0.05
+42,pos17,Ours_DecisionTree,277,40,0.9606498337754423,0.125,0.25
+42,pos18,Ours_Linear,238,38,1.0,0.0,0.0
+42,pos18,Ours_DecisionTree,238,38,1.0,0.0,0.0

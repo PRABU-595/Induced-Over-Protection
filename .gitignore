@@ -1,0 +1,32 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Paper drafts & compiled documents (never commit paper files)
+Paper/
+*.tex
+*.bib
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.docx
+*.pdf
+
+# Large downloaded ETH Zurich HDF5 datasets (~30 GB; re-fetch via scripts/fetch_eth_positions.py)
+data/eth_zurich/*.h5
+data/eth_zurich/*.part
+data/eth_zurich/*.meta.json
+
+# Secrets & OS files
+.env
+*.pem
+*.key
+.DS_Store
+Thumbs.db

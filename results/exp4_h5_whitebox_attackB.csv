@@ -1,0 +1,3 @@
+seed,assumption,target_base,detector,best_shape,best_period_s,best_duty,best_depth,progress_ratio,attacker_cost_frac,max_whitebox_prob,exceeds_095
+42,ASSUMES_WHITEBOX_DETECTOR_ACCESS,ETH_Solar_pos06,ASVM_heldout_pos06,square,0.062,0.96,1.0,1.1555555555555554,0.0,0.8970556258612754,False
+42,ASSUMES_WHITEBOX_DETECTOR_ACCESS,ETH_Solar_pos13,ASVM_heldout_pos13,square,0.062,0.85,1.0,2.0,0.02222469255196697,0.9189023366068026,False

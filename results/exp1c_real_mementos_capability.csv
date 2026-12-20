@@ -1,0 +1,10 @@
+seed,trace_source,is_synthetic,attack,jitter_frac_of_cycle,t_cycle_s,benign_loops,attack_loops,progress_ratio,attacker_cost_frac
+42,"Mementos RFID trace 2 (1 kHz, WISP 4.1, 30 kOhm)",False,livelock_desync,0.0,7.8464,17,17,1.0,0.14594260695033945
+42,"Mementos RFID trace 2 (1 kHz, WISP 4.1, 30 kOhm)",False,livelock_desync,0.02,7.8464,17,17,1.0,0.1398609092031629
+42,"Mementos RFID trace 2 (1 kHz, WISP 4.1, 30 kOhm)",False,livelock_desync,0.05,7.8464,17,7,0.4117647058823529,0.13463848959073008
+42,"Mementos RFID trace 2 (1 kHz, WISP 4.1, 30 kOhm)",False,livelock_desync,0.1,7.8464,17,14,0.8235294117647058,0.13089458896395026
+42,"Mementos RFID trace 2 (1 kHz, WISP 4.1, 30 kOhm)",False,livelock_desync,0.2,7.8464,17,17,1.0,0.12775610332290624
+42,"Mementos RFID trace 2 (1 kHz, WISP 4.1, 30 kOhm)",False,livelock_desync,0.35,7.8464,17,10,0.5882352941176471,0.15304234944219783
+42,"Mementos RFID trace 2 (1 kHz, WISP 4.1, 30 kOhm)",False,livelock_desync,0.5,7.8464,17,17,1.0,0.13942098842186024
+42,"Mementos RFID trace 2 (1 kHz, WISP 4.1, 30 kOhm)",False,livelock_desync,0.75,7.8464,17,17,1.0,0.13035425034255982
+42,"Mementos RFID trace 2 (1 kHz, WISP 4.1, 30 kOhm)",False,livelock_desync,1.0,7.8464,17,7,0.4117647058823529,0.08971000165815042

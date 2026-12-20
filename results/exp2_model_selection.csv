@@ -1,0 +1,17 @@
+seed,split,model,role_note,macro_f1,fpr_benign_all
+42,LOOCV_pos16,Ours_DecisionTree,overfits_solar_domain,0.9365079365079365,0.25
+42,LOOCV_pos16,Ours_Linear,primary_linear,0.9365079365079365,0.25
+42,LOOCV_pos16,Ours_RF10,linear_comparator,0.9365079365079365,0.25
+42,LOOCV_pos16,Ours_Ridge,linear_comparator,0.646640826873385,0.25
+42,LOOCV_pos06,Ours_DecisionTree,overfits_solar_domain,1.0,0.0
+42,LOOCV_pos06,Ours_Linear,primary_linear,1.0,0.0
+42,LOOCV_pos06,Ours_RF10,linear_comparator,1.0,0.0
+42,LOOCV_pos06,Ours_Ridge,linear_comparator,1.0,0.0
+42,LOOCV_pos13,Ours_DecisionTree,overfits_solar_domain,0.9958331705665585,0.0125
+42,LOOCV_pos13,Ours_Linear,primary_linear,0.9958331705665585,0.0125
+42,LOOCV_pos13,Ours_RF10,linear_comparator,0.9958331705665585,0.0125
+42,LOOCV_pos13,Ours_Ridge,linear_comparator,0.9910783105035802,0.0125
+42,cross_domain_RF,Ours_DecisionTree,overfits_solar_domain,0.772005772005772,0.4444444444444444
+42,cross_domain_RF,Ours_Linear,primary_linear,0.9721362229102167,0.1111111111111111
+42,cross_domain_RF,Ours_RF10,linear_comparator,0.8007518796992481,0.4444444444444444
+42,cross_domain_RF,Ours_Ridge,linear_comparator,0.9424342105263157,0.2222222222222222

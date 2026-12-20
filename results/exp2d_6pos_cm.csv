@@ -1,0 +1,5 @@
+,benign,livelock,threshold_induction,mitigation_induction
+benign,450,0,0,3
+livelock,0,147,0,0
+threshold_induction,0,0,422,1
+mitigation_induction,3,0,0,450
